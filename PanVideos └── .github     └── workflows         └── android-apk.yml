@@ -1,0 +1,81 @@
+PanVideos/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+├── docker-compose.yml
+├── .env.example
+│
+├── android/
+│   ├── settings.gradle.kts
+│   ├── build.gradle.kts
+│   ├── gradle.properties
+│   │
+│   └── app/
+│       ├── build.gradle.kts
+│       └── src/
+│           └── main/
+│               ├── AndroidManifest.xml
+│               ├── java/
+│               │   └── com/
+│               │       └── panvideos/
+│               │           └── app/
+│               │               ├── MainActivity.kt
+│               │               ├── ui/
+│               │               │   ├── HomeScreen.kt
+│               │               │   ├── VideoScreen.kt
+│               │               │   ├── VoiceScreen.kt
+│               │               │   └── SettingsScreen.kt
+│               │               ├── data/
+│               │               │   ├── ApiService.kt
+│               │               │   └── Models.kt
+│               │               └── player/
+│               │                   └── VideoPlayer.kt
+│               └── res/
+│                   ├── drawable/
+│                   ├── mipmap/
+│                   └── values/
+│
+├── backend/
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── config.py
+│   │   ├── api/
+│   │   │   ├── videos.py
+│   │   │   ├── dubbing.py
+│   │   │   └── voices.py
+│   │   ├── services/
+│   │   │   ├── transcription.py
+│   │   │   ├── translation.py
+│   │   │   ├── voice_engine.py
+│   │   │   ├── chatterbox.py
+│   │   │   ├── audio_separator.py
+│   │   │   ├── synchronization.py
+│   │   │   └── video_export.py
+│   │   └── models/
+│   │       └── schemas.py
+│   └── tests/
+│
+├── web/
+│   ├── package.json
+│   ├── index.html
+│   └── src/
+│       ├── App.jsx
+│       ├── components/
+│       ├── pages/
+│       └── styles/
+│
+├── storage/
+│   ├── uploads/
+│   ├── audio/
+│   ├── subtitles/
+│   └── exports/
+│
+├── models/
+│   └── README.md
+│
+└── .github/
+    └── workflows/
+        └── android-apk.yml
